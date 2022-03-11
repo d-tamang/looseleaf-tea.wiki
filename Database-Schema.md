@@ -14,6 +14,8 @@
 
 * `cart_id` references `carts`
 * `review_id` references `reviews`
+* `has_many reviews`
+* `has_one cart`
 
 ## **`carts`**
 
