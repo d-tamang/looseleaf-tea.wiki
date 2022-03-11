@@ -14,7 +14,7 @@ LooseLeaf Tea, a clone of Leland Tea Company's website, will allow user to view 
 
 ## 4) Product List/Detail Pages/Menu (2 days)
 * Display all products of selected tea category grid style (likely will feature black, green, and herbal)
-* When product selected, open to product detail page with description, and the ability to select size/quantity to add to cart
+* When product selected, open to product detail page with description, and the ability to select size to add to cart
 * Menu page featuring the cafe's in person lunch menu with prices (visual purposes only, no links or ability to add to cart)
 
 ## 5) Cart CRUD feature (2 days)
