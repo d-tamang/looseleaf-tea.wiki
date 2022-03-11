@@ -45,3 +45,5 @@ column name|data type|details|
 * `product_id` references `products`
 * `belongs_to user`
 * `belongs_to tea`
+
+## **`teas`**
