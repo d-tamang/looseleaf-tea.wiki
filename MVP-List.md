@@ -2,7 +2,7 @@ LooseLeaf Tea, a clone of Leland Tea Company's website, will allow user to view 
 
 ## 1) Hosting on Heroku (1/2 day)
 
-## 2) New account creation, login, and guest/demo login (2 days)
+## 2) User Authentication (2 days)
 * Sign up, log in, and log out
 * Demo login to test the site out
 * Certain features only accessed with logging in (adding to cart, viewing previous order history)
