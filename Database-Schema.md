@@ -42,7 +42,7 @@ column name|data type|details|
 |`tea_id`|integer|foreign key, indexed|
 
 * `reviewer_id` references `reviews`
-* `product_id` references `products`
+* `tea_id` references `teas`
 * `belongs_to user`
 * `belongs_to tea`
 
