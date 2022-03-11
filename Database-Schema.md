@@ -64,7 +64,7 @@ column name|data type|details|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `card_id` references `carts`
+* `cart_id` references `carts`
 * `review_id` references `reviews`
 * `has_many reviews`
 * `belongs_to cart`
