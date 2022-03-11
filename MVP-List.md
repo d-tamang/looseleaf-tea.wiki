@@ -1,6 +1,6 @@
 LooseLeaf Tea, a clone of Leland Tea Company's website, will allow users to view the cafe's menu/hours of operation/store info, browse the site's selection of teas, sign up/login/log out, and add/remove items from the cart as desired.
 
-### ## 1) Hosting on Heroku (1/2 day)
+### 1) Hosting on Heroku (1/2 day)
 
 ## 2) User Authentication (2 days)
 * Sign up, log in, and log out
