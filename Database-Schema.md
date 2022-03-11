@@ -56,7 +56,7 @@ column name|data type|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
-|`size`|integer|not null|
+|`size`|string|not null|
 |`price`|integer|not null|
 |`cart_id`|integer|foreign key, indexed|
 |`review_id`|integer|foreign key, indexed|
