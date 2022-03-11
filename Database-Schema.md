@@ -47,3 +47,16 @@ column name|data type|details|
 * `belongs_to tea`
 
 ## **`teas`**
+
+|column name|data type|details|
+|`id`|integer|not null, primary key|
+|`name`|string|not null|
+|`size`|integer|not null|
+|`price`|integer|not null|
+|`cart_id`|integer|foreign key, indexed|
+|`review_id`|integer|foreign key, indexed|
+
+* `card_id` references `carts`
+* `review_id` references `reviews`
+* `has_many reviews`
+* `belongs_to cart`
