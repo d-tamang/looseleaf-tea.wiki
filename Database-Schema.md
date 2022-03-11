@@ -1,4 +1,4 @@
-**`users`**
+## **`users`**
 
 |column name|data type|details|
 |---|---|---|
@@ -15,7 +15,7 @@
 * `cart_id` references `carts`
 * `review_id` references `reviews`
 
-**`carts`**
+## **`carts`**
 
 |column name|data type|details|
 |---|---|---|
