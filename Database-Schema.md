@@ -24,6 +24,8 @@
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
 |`tea_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * `user_id` references `users`
 * `tea_id` references `teas`
@@ -40,6 +42,8 @@ column name|data type|details|
 |`stars`|integer|not null|
 |`reviewer_id`|integer|not null, indexed, foreign key|
 |`tea_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * `reviewer_id` references `reviews`
 * `tea_id` references `teas`
@@ -55,6 +59,8 @@ column name|data type|details|
 |`price`|integer|not null|
 |`cart_id`|integer|foreign key, indexed|
 |`review_id`|integer|foreign key, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * `card_id` references `carts`
 * `review_id` references `reviews`
