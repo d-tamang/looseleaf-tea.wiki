@@ -29,3 +29,19 @@
 * `tea_id` references `teas`
 * `belongs_to user`
 * `has_many teas`
+
+## **`reviews`**
+
+column name|data type|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`title`|string|not null|
+|`body`|text|not null|
+|`stars`|integer|not null|
+|`reviewer_id`|integer|foreign key, indexed|
+|`tea_id`|integer|foreign key, indexed|
+
+`reviewer_id` references `reviews`
+`product_id` references `products`
+`belongs_to user`
+`belongs_to tea`
