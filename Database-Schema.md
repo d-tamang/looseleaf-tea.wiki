@@ -38,8 +38,8 @@ column name|data type|details|
 |`title`|string|not null|
 |`body`|text|not null|
 |`stars`|integer|not null|
-|`reviewer_id`|integer|foreign key, indexed|
-|`tea_id`|integer|foreign key, indexed|
+|`reviewer_id`|integer|not null, foreign key, indexed|
+|`tea_id`|integer|not null, foreign key, indexed|
 
 * `reviewer_id` references `reviews`
 * `tea_id` references `teas`
