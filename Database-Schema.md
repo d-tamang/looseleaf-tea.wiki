@@ -41,7 +41,7 @@ column name|data type|details|
 |`reviewer_id`|integer|foreign key, indexed|
 |`tea_id`|integer|foreign key, indexed|
 
-`reviewer_id` references `reviews`
-`product_id` references `products`
-`belongs_to user`
-`belongs_to tea`
+* `reviewer_id` references `reviews`
+* `product_id` references `products`
+* `belongs_to user`
+* `belongs_to tea`
