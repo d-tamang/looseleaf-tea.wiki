@@ -23,7 +23,7 @@
           1: {
               id: 1,
               name: 'example5',
-              description: 'example6'
+              description: 'example6',
               size: 'S',
               price: 15,
               cart_id: [1],
