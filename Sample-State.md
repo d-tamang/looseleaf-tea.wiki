@@ -43,7 +43,7 @@
              },
          ui: {
               loading: true/false,
-              cart_modal: true/false,
+              cartModal: true/false,
              },
      errors: {
              login: ["Incorrect username/password combination"],
