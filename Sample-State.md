@@ -42,10 +42,8 @@
              currentUser: 1
              },
          ui: {
-           1: {
-               loading: true/false,
-               cart_modal: true/false,
-              }
+              loading: true/false,
+              cart_modal: true/false,
              },
      errors: {
              login: ["Incorrect username/password combination"],
