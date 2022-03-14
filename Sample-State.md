@@ -9,7 +9,7 @@
                password_digest: 'example3',
                session_token: 'example4',
                cart_id: 1,
-               reviews: []
+               reviews: [1, 2, 3, etc]
               }
             },
      carts: {
