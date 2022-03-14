@@ -45,7 +45,7 @@ column name|data type|details|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `reviewer_id` references `reviews`
+* `reviewer_id` references `users`
 * `tea_id` references `teas`
 * `belongs_to user`
 * `belongs_to tea`
