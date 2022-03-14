@@ -15,8 +15,8 @@
      carts: {
           1: {
               id: 1,
-              user: 1,
-              teas: [1,2,3, etc]
+              user_id: 1,
+              tea_id: [1,2,3, etc]
               }
             },
       teas: {
