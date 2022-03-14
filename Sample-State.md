@@ -24,7 +24,7 @@
               description: 'example6',
               size: 'S',
               price: 15,
-              cart_id: [1],
+              cart_id: 1,
               review_id: [1, 2, 3, etc]
              }
             },
