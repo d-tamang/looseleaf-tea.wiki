@@ -5,7 +5,6 @@
            1: {
                id: 1,
                username: 'example1',
-               email: 'example2',
                cart_id: 1,
                review_id: [1, 2, 3, etc]
               }
