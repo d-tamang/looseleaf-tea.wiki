@@ -16,7 +16,7 @@
           1: {
               id: 1,
               user: 1,
-              teas: [1,2,3, etc],
+              teas: [1,2,3, etc]
               }
             },
       teas: {
@@ -43,11 +43,11 @@
              },
          ui: {
               loading: true/false,
-              cartModal: true/false,
+              cartModal: true/false
              },
      errors: {
-             login: ["Incorrect username/password combination"],
-             reviewForm: 'Review cannot be blank.'
+             login: ['Incorrect username/password combination'],
+             reviewForm: ['Review cannot be blank']
              }
             }
 }
