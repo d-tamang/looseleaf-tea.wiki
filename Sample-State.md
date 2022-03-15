@@ -1,51 +1,47 @@
 ```js
 {
   entities: {
-      users: {
-           1: {
-               id: 1,
-               username: 'example1',
-               cart_id: 1,
-               review_id: [1, 2, 3, etc]
-              }
-            },
-     carts: {
-          1: {
-              id: 1,
-              user_id: 1,
-              tea_id: [1,2,3, etc]
-              }
-            },
-      teas: {
-          1: {
-              id: 1,
-              name: 'example5',
-              description: 'example6',
-              size: 'S',
-              price: 15,
-              cart_id: 1,
-              review_id: [1, 2, 3, etc]
-             }
-            },
+        users: {
+             1:  {
+                   id: 1,
+                   username: 'example1',
+                 }
+               },
+  cart_items: {
+            1:  {
+                  id: 1,
+                  user_id: 1,
+                  tea_id: 1
+                },
+              },
+       teas: {
+           1:  {
+                 id: 1,
+                 name: 'example2',
+                 description: 'example3',
+                 size: 'S',
+                 price: 15,
+               }
+             },
    reviews: {
-             id: 1,
-             title: 'example7',
-             body: 'example8',
-             stars: 5,
-             reviewer_id: 1,
-             tea_id: 1
+              id: 1,
+              title: 'example4',
+              body: 'example5',
+              stars: 5,
+              reviewer_id: 1,
+              tea_id: 1
              },
-    session: {
-             currentUser: 1
-             },
-         ui: {
+   session: {
+              currentUser: 1
+            },
+        ui: {
               loading: true/false,
               cartModal: true/false
-             },
-     errors: {
+            },
+    errors: {
              login: ['Incorrect username/password combination'],
              reviewForm: ['Review cannot be blank']
-             }
             }
+           }
 }
 ```
