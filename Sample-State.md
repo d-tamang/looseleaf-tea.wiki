@@ -2,10 +2,10 @@
 {
  entities: {
        users: {
-             1:  {
-                   id: 1,
-                   username: 'example1'
-                 }
+             1: {
+                  id: 1,
+                  username: 'example1'
+                }
               },
   cart_items: {
              1: {
