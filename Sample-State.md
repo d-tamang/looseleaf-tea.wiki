@@ -32,7 +32,8 @@
                   reviewer_id: 1,
                   tea_id: 1
                 }
-             },
+             }
+          },
  session: {
             currentUser: 1
           },
