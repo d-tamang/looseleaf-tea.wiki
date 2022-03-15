@@ -12,7 +12,7 @@
                   id: 1,
                   user_id: 1,
                   tea_id: 1
-                },
+                }
               },
        teas: {
            1:  {
@@ -20,7 +20,7 @@
                  name: 'example2',
                  description: 'example3',
                  size: 'S',
-                 price: 15,
+                 price: 15
                }
              },
    reviews: {
