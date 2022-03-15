@@ -7,30 +7,30 @@
 |`email`|string|not null, indexed, unique|
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
-|`cart_id`|integer|foreign key|
+|`cart_items_id`|integer|foreign key|
 |`review_id`|integer|foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `cart_id` references `carts`
+* `cart_items_id` references `cart_items`
 * `review_id` references `reviews`
 * `has_many reviews`
-* `has_one cart`
+* `has_many cart_items`
 
-## **`carts`**
+## **`cart_items`**
 
 |column name|data type|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
-|`user_id`|integer|not null, indexed, foreign key|
-|`tea_id`|integer|not null, indexed, foreign key|
+|`user_id`|integer|not null, foreign key|
+|`tea_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * `user_id` references `users`
 * `tea_id` references `teas`
 * `belongs_to user`
-* `has_many teas`
+* `belongs_to tea`
 
 ## **`reviews`**
 
@@ -59,12 +59,12 @@ column name|data type|details|
 |`description`|text|not null|
 |`size`|string|not null|
 |`price`|integer|not null|
-|`cart_id`|integer|foreign key, indexed|
-|`review_id`|integer|foreign key, indexed|
+|`cart_items_id`|integer|foreign key|
+|`review_id`|integer|foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `cart_id` references `carts`
+* `cart_items_id` references `carts`
 * `review_id` references `reviews`
 * `has_many reviews`
-* `belongs_to cart`
+* `has_many cart_items`
