@@ -8,14 +8,14 @@
                  }
               },
   cart_items: {
-            1:  {
+             1: {
                   id: 1,
                   user_id: 1,
                   tea_id: 1
                 }
               },
         teas: {
-            1:  {
+             1: {
                   id: 1,
                   name: 'example2',
                   description: 'example3',
@@ -24,12 +24,14 @@
                 }
               },
      reviews: {
-                id: 1,
-                title: 'example4',
-                body: 'example5',
-                stars: 5,
-                reviewer_id: 1,
-                tea_id: 1
+             1: {
+                  id: 1,
+                  title: 'example4',
+                  body: 'example5',
+                  stars: 5,
+                  reviewer_id: 1,
+                  tea_id: 1
+                }
              },
     session: {
               currentUser: 1
