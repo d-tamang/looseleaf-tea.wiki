@@ -33,17 +33,16 @@
                   tea_id: 1
                 }
              },
-    session: {
-              currentUser: 1
-             },
-         ui: {
-               loading: true/false,
-               cartModal: true/false
-             },
-     errors: {
-               login: ['Incorrect username/password combination'],
-               reviewForm: ['Review cannot be blank']
-             }
-           }
+ session: {
+            currentUser: 1
+          },
+      ui: {
+            loading: true/false,
+            cartModal: true/false
+          },
+  errors: {
+            login: ['Incorrect username/password combination'],
+            reviewForm: ['Review cannot be blank']
+          }
 }
 ```
