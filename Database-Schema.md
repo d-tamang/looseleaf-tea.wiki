@@ -7,8 +7,6 @@
 |`email`|string|not null, indexed, unique|
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
-|`cart_items_id`|integer|foreign key|
-|`review_id`|integer|foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
@@ -59,8 +57,6 @@ column name|data type|details|
 |`description`|text|not null|
 |`size`|string|not null|
 |`price`|integer|not null|
-|`cart_items_id`|integer|foreign key|
-|`review_id`|integer|foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
