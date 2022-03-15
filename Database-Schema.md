@@ -10,8 +10,6 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `cart_items_id` references `cart_items`
-* `review_id` references `reviews`
 * `has_many reviews`
 * `has_many cart_items`
 
