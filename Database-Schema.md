@@ -58,7 +58,5 @@ column name|data type|details|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `cart_items_id` references `carts`
-* `review_id` references `reviews`
 * `has_many reviews`
 * `has_many cart_items`
