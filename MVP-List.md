@@ -7,22 +7,20 @@ LooseLeaf Tea, a clone of Leland Tea Company's website, will allow users to view
 * Demo login to test the site out
 * Certain features only accessed with logging in (adding to cart, viewing previous order history)
 
-### 3) Visually Appealing Homepage (1 day)
-* Drop down top navigation for tea categories
-* 3 main landing images - shop teas, browse menu, and meet founder (in this case, website creator)
-* Testimonials
+### 3) Search (1 day)
+* Top right hand search bar that allows users to type in and search for specific teas, rendering a list of all teas that include the letter/word inputted
 
-### 4) Product List/Detail Pages/Menu (2 days)
+### 4) Products/Teas/Cafe Menu (2 days)
 * Display all products of selected tea category grid style (likely will feature black, green, and herbal)
-* When product selected, open to product detail page with description, and the ability to select size to add to cart
+* When product is selected, open to product detail page with description, and the ability to select size to add to cart
 * Menu page featuring the cafe's in person lunch menu with prices (visual purposes only, no links or ability to add to cart)
 
-### 5) Cart CRUD feature (2 days)
+### 5) Cart (2 days)
 * Sidebar/cart modal
 * Add items to cart/remove items from cart
 * Cart displays selected items and subtotal
 
-### 6) User Account Dashboard (1 day)
-* Display previous order history and account details (saved addresses)
+### 6) Reviews (1 day)
+* Allow user to write reviews and select star rating (1-5) for each product on it's corresponding product detail page
 
 ### 7) Production readME (1/2 day)
