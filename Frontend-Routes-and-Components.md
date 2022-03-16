@@ -1,13 +1,23 @@
 * `/`
-  * Homepage Container
-  * `TopNavigation` - links to collections, contact, and menu
+  * `HomepageComponent`
 
-* `/collections`
-  * `/green`, `/black`, `/herbal`
-    * `/teaId`
+* `/login`
+  * `SessionForm`
 
-* `/contact`
+* `/signup`
+  * `SessionForm`
+
+* `/teas`
+  * `TeasIndex`
+
+* `/teas/:teaId`
+  * `TeaShow`
+
+* `/review/new`
+  * `ReviewForm`
 
 * `/menu`
+  * `MenuComponent`
 
-* `/account`
+* `/cart`
+  * `CartIndex`
