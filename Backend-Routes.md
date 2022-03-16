@@ -19,5 +19,5 @@
 * `POST`
 
 ## `cart_items`
-* `GET /api/cart_items` - returns logged in user's cart items
+* `GET /api/cart_items` - returns current user's cart items
 * `DELETE /api/cart_items/:id` - remove specific cart item
