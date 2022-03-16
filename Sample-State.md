@@ -7,11 +7,11 @@
                   username: 'example1'
                 }
               },
-  cart_items: {
+  cartItems: {
              1: {
                   id: 1,
-                  user_id: 1,
-                  tea_id: 1
+                  userId: 1,
+                  teaId: 1
                 }
               },
         teas: {
@@ -29,8 +29,8 @@
                   title: 'example4',
                   body: 'example5',
                   stars: 5,
-                  reviewer_id: 1,
-                  tea_id: 1
+                  reviewerId: 1,
+                  teaId: 1
                 }
              }
           },
