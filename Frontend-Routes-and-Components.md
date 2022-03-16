@@ -1,5 +1,5 @@
 * `/`
-  * `HomepageComponent`
+  * `HomepageIndex`
 
 * `/login`
   * `SessionForm`
@@ -12,12 +12,11 @@
 
 * `/teas/:teaId`
   * `TeaShow`
-
-* `/review/new`
   * `ReviewForm`
 
 * `/menu`
-  * `MenuComponent`
+  * `MenuIndex`
 
 * `/cart`
   * `CartIndex`
+    * `CartIndexItem`
