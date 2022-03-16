@@ -17,6 +17,8 @@
 
 ## `reviews`
 * `POST /api/reviews` - post a review under a specific tea
+* `UPDATE /api/reviews/:id` - edit a review
+* `DELETE /api/reviews/:id` - delete a review
 
 ## `cart_items`
 * `POST /api/cart_items` - add to current user's cart
