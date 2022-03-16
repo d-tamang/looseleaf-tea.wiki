@@ -16,8 +16,9 @@
 * `GET /api/teas/:id` - returns specific tea
 
 ## `reviews`
-* `POST`
+* `POST /api/reviews` - post a review under a specific tea
 
 ## `cart_items`
+* `POST /api/cart_items` - add to current user's cart
 * `GET /api/cart_items` - returns current user's cart items
 * `DELETE /api/cart_items/:id` - remove specific cart item
