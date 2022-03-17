@@ -8,7 +8,7 @@
   * `SessionForm`
 
 * `/teas`
-  * `TeasIndex`
+  * `AllTeasIndex`
 
 * `/teas/black`
   * `BlackTeasIndex`
