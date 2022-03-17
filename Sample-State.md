@@ -4,7 +4,7 @@
        users: {
              1: {
                   id: 1,
-                  username: 'example1'
+                  email: 'example1'
                 }
               },
   cartItems: {
