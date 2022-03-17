@@ -13,6 +13,9 @@
 
 ## `teas`
 * `GET /api/teas` - returns all teas
+* `GET /api/teas/black` returns all black teas
+* `GET /api/teas/green` returns all green teas
+* `GET /api/teas/herbal` returns all herbal teas
 * `GET /api/teas/:id` - returns specific tea
 
 ## `reviews`
