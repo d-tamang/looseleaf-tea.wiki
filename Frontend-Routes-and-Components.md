@@ -19,7 +19,7 @@
 * `/teas/herbal`
   * `HerbalTeasIndex`
 
-* `/teas/type/:teaId` type being black, green, or herbal
+* `/teas/:teaId`
   * `TeaShow`
   * `ReviewForm`
   * `ReviewIndex`
