@@ -16,7 +16,7 @@
 * `GET /api/teas/black` returns all black teas
 * `GET /api/teas/green` returns all green teas
 * `GET /api/teas/herbal` returns all herbal teas
-* `GET /api/teas/:id` - returns specific tea
+* `GET /api/teas/type/:id` - returns specific tea of type black, green, or herbal
 
 ## `reviews`
 * `POST /api/reviews` - post a review under a specific tea
