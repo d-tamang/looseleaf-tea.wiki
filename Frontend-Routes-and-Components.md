@@ -1,12 +1,6 @@
 * `/`
   * `HomepageIndex`
 
-* `/login`
-  * `SessionForm`
-
-* `/signup`
-  * `SessionForm`
-
 * `/teas`
   * `AllTeasIndex`
 
@@ -25,7 +19,16 @@
   * `ReviewIndex`
 
 * `/menu`
-  * `MenuIndex`
+  * `Menu`
+
+* `/account`
+  * `Account`
+
+* `/account/login`
+  * `SessionForm`
+
+* `/account/register`
+  * `SessionForm`
 
 (possibly, cart may be featured in nav bar)
 * `/cart`
