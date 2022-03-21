@@ -1,5 +1,7 @@
 Welcome to the looseleaf-tea wiki!
 
+[Heroku Live Link](https://looseleaf-tea.herokuapp.com/#/)
+
 # LooseLeaf Proposal
 
 + [MVP List](https://github.com/d-tamang/looseleaf-tea/wiki/MVP-List)
