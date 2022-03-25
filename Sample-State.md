@@ -4,6 +4,8 @@
        users: {
              1: {
                   id: 1,
+                  first_name: "Demo",
+                  last_name: "User",
                   email: 'example1'
                 }
               },
@@ -11,7 +13,9 @@
              1: {
                   id: 1,
                   userId: 1,
-                  teaId: 1
+                  teaId: 1,
+                  price: 15,
+                  size: "Small"
                 }
               },
         teas: {
