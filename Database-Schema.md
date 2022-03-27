@@ -36,13 +36,13 @@ column name|data type|details|
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
 |`body`|text|not null|
-|`stars`|integer|not null|
-|`reviewer_id`|integer|not null, indexed, foreign key|
+|`rating`|integer|not null|
+|`user_id`|integer|not null, indexed, foreign key|
 |`tea_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `reviewer_id` references `users`
+* `user_id` references `users`
 * `tea_id` references `teas`
 * `belongs_to user`
 * `belongs_to tea`
