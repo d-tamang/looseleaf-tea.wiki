@@ -32,8 +32,8 @@
                   id: 1,
                   title: 'example4',
                   body: 'example5',
-                  stars: 5,
-                  reviewerId: 1,
+                  rating: 5,
+                  userId: 1,
                   teaId: 1
                 }
              }
@@ -41,12 +41,8 @@
  session: {
             currentUser: 1
           },
-      ui: {
-            loading: true/false,
-            cartModal: true/false
-          },
   errors: {
-            login: ['Incorrect username/password combination'],
+            login: ['Invalid email or password'],
             reviewForm: ['Review cannot be blank']
           }
 }
