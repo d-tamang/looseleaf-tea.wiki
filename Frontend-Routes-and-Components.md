@@ -1,4 +1,5 @@
 * `/`
+  * `NavBarComponent` (has cart sidebar)
   * `HomepageIndex`
 
 * `/teas`
@@ -25,12 +26,7 @@
   * `Account`
 
 * `/account/login`
-  * `SessionForm`
+  * `LoginForm`
 
 * `/account/register`
-  * `SessionForm`
-
-(possibly, cart may be featured in nav bar)
-* `/cart`
-  * `CartIndex`
-    * `CartIndexItem`
+  * `SignupForm`
